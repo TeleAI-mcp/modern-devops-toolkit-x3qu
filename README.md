@@ -1,2 +1,3 @@
-# modern-devops-toolkit-x3qu
-Automated issue comment bot repository
+# Modern Devops Toolkit X3Qu
+
+Automated issue comment bot repository.
